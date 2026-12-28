@@ -224,8 +224,8 @@
               <span class="entry-category">Self</span>
               <time class="entry-year" datetime="2026">2026</time>
             </span>
-            <h3 class="entry-title">Photography &amp; Design Web Application</h3>
-            <p class="entry-blurb">Designed and built a photography portfolio single-page application from scratch, covering component architecture, a hand-coded SVG visual system, and deployment.</p>
+            <h3 class="entry-title">Photography &amp; Design Portfolio Website</h3>
+            <p class="entry-blurb">My concert photography portfolio, live at <a href="https://jenkinsphotographyanddesigns.com" rel="noopener noreferrer" target="_blank">jenkinsphotographyanddesigns.com</a>. I designed and built it as a React single-page app with a hand-coded SVG visual system, a Cloudinary image pipeline and a hardened deployment.</p>
           </span>
           <svg class="icon icon-chevron" aria-hidden="true" focusable="false"><use href="#icon-chevron-right" /></svg>
         </summary>
@@ -235,12 +235,24 @@
           <div class="entry-block">
             <p class="entry-label">Tech Stack</p>
             <ul class="chip-list">
-              <li>React</li><li>Vite</li><li>React Router</li><li>Tailwind CSS</li><li>Framer Motion</li><li>Cloudinary</li><li>Google Forms API</li>
+              <li>React</li><li>Vite</li><li>React Router</li><li>Tailwind CSS</li><li>Framer Motion</li><li>Cloudinary</li><li>Node.js</li><li>Sharp</li><li>Apache</li><li>Google Forms API</li>
             </ul>
           </div>
           <div class="entry-block">
-            <p class="entry-label">Project Log</p>
-            <p class="entry-description">Built with React and Vite, using React Router for client-side routing and an Apache rewrite rule for SPA fallback on a traditional web host. Designed a token-based CSS system on top of Tailwind CSS, where background, foreground, primary, and border colors resolve from CSS custom properties instead of hardcoded values throughout the codebase, paired with a dual-typeface system that sets serif display type for headlines against a monospace face for HUD-style labels and metadata. Hand-coded an SVG component library for the site's visual language, including corner frames, HUD-style status readouts, data-stream displays, signal indicators, and procedural textures, with no icon or graphics library involved. Used Framer Motion throughout for scroll-triggered entrance animations, a shared-layout animated underline that tracks the active nav link, and animated dropdown and mobile menus, with a scroll-reactive navbar that shifts from transparent over the hero to a blurred, opaque bar once the page scrolls. Built a photo and video carousel with touch swipe detection and tap-zone navigation, and a gallery layout engine that greedily balances photos across columns by aspect ratio, keeping camera and smartphone captures visually consistent while respecting each photo's native proportions; camera photos surface hover-triggered metadata overlays for aperture, ISO, shutter speed, and camera model, while phone photos surface the moment or event captured instead. Structured each gallery category as two curated halves, camera work framed as "Precision &amp; Intent" and phone captures framed as "Spontaneous Captures," giving the photography its own editorial voice instead of one undifferentiated grid. Built an image pipeline backed by Cloudinary: a Node.js migration script uses Sharp to downscale and compress source photos before uploading them, and every image on the site requests a Cloudinary-transformed URL with automatic format and quality selection plus a generated srcset across eight breakpoints, so the browser only downloads the resolution it actually needs. Wired the contact form to the Google Forms API so submissions land directly in a spreadsheet without a custom backend. Implemented the full SEO layer from scratch, including per-page meta tags, Open Graph tags, and JSON-LD structured data.</p>
+            <p class="entry-label">Architecture &amp; Visual System</p>
+            <p class="entry-description">Built with React and Vite, using React Router for client-side routing and an Apache rewrite rule for SPA fallback on a traditional web host. Designed a token-based CSS system on top of Tailwind CSS, where background, foreground, primary, and border colors resolve from CSS custom properties instead of hardcoded values, paired with serif display type for headlines against a monospace face for HUD-style labels. Hand-coded an SVG component library for the site's visual language, including corner frames, HUD-style status readouts, data-stream displays, signal indicators, and procedural textures, with no icon or graphics library involved. Used Framer Motion for scroll-triggered entrance animations, an animated underline that tracks the active nav link, and animated dropdown and mobile menus, with a navbar that shifts from transparent over the hero to a blurred, opaque bar once the page scrolls.</p>
+          </div>
+          <div class="entry-block">
+            <p class="entry-label">Galleries</p>
+            <p class="entry-description">Restructured the site around concert photography, with separate galleries for concerts, portraits, landscapes, and events. Wrote a layout engine that places each photo carousel into whichever column is currently shortest, keeping the curated order while evening out the bottom edge. The column count adapts to the screen, from one column on phones up to five on 2560px monitors, and a short section uses fewer, wider columns instead of leaving empty ones. Each image tells the browser its rendered column width, so the browser picks a matching image size; this fixed landscape photos that were showing up blurry on desktop. Carousels support touch swipes and tap zones covering each half of the photo.</p>
+          </div>
+          <div class="entry-block">
+            <p class="entry-label">Image Pipeline &amp; Protection</p>
+            <p class="entry-description">Built an image pipeline backed by Cloudinary. A Node.js script uses Sharp to downscale every source photo, re-encode it from raw pixels so no camera, phone, timestamp, or GPS metadata survives, embed only an artist and copyright notice, and upload it while purging the CDN's cached copy. Every image on the site requests a Cloudinary URL with automatic format and quality selection and a srcset across eight widths, so the browser only downloads the resolution it needs. To deter casual saving, right-click and drag on photos are blocked with a copyright notice instead, and on iOS, where long-press ignores those handlers, an invisible branded image sits over each photo so "Save Image" grabs that instead of the original.</p>
+          </div>
+          <div class="entry-block">
+            <p class="entry-label">Security, SEO &amp; Contact</p>
+            <p class="entry-description">Hardened the Apache deployment with a Content Security Policy that only allows code from the site itself, images and video from Cloudinary, fonts from Google Fonts, and form submissions to Google Forms, plus HSTS, clickjacking and MIME-sniffing protection, a restrictive permissions policy, and a rule that refuses to serve dotfiles such as .env. Kept dependencies patched through regular vulnerability fixes. Implemented the SEO layer with per-page meta tags, Open Graph tags with a preview image for each gallery, JSON-LD structured data, a sitemap, and robots.txt. Wired the contact form to Google Forms so submissions land directly in a spreadsheet without a custom backend.</p>
           </div>
           <dl class="entry-facts">
             <div><dt>Role</dt><dd>Front End Developer &amp; Designer</dd></div>
