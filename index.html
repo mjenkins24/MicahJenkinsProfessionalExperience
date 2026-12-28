@@ -135,8 +135,8 @@
               <span class="entry-category">Professional</span>
               <time class="entry-year" datetime="2025">2025</time>
             </span>
-            <h3 class="entry-title">Data Engineering</h3>
-            <p class="entry-blurb">I build and maintain the dbt Cloud and Snowflake pipelines behind enterprise marketing analytics, and fix security issues in backend and cloud services.</p>
+            <h3 class="entry-title">Data Engineering - USAA</h3>
+            <p class="entry-blurb">I build and maintain the dbt Cloud and Snowflake pipelines behind enterprise marketing analytics, run their data quality monitoring and production releases, and fix security issues in backend and cloud services.</p>
           </span>
           <svg class="icon icon-chevron" aria-hidden="true" focusable="false"><use href="#icon-chevron-right" /></svg>
         </summary>
@@ -146,24 +146,28 @@
           <div class="entry-block">
             <p class="entry-label">Tech Stack</p>
             <ul class="chip-list">
-              <li>dbt Cloud</li><li>Control-M</li><li>Snowflake</li><li>GitLab</li><li>Terraform</li><li>Adverity</li><li>Spring Boot</li><li>Kafka</li><li>AWS Lambda</li>
+              <li>dbt Cloud</li><li>Control-M</li><li>Snowflake</li><li>GitLab</li><li>Terraform</li><li>Adverity</li><li>Spring Boot</li><li>Kafka</li><li>AWS Lambda</li><li>Java</li>
             </ul>
           </div>
           <div class="entry-block">
             <p class="entry-label">Analytics Engineering</p>
-            <p class="entry-description">Developed and refined dbt Cloud models and Snowflake transformations powering enterprise marketing analytics. Designed reusable models and macros built on incremental processing, deliberate materialization strategies, clustering, unique-key management, and data type standardization. Refactored existing transformation logic through model restructuring, targeted refresh patterns, event-date filtering, version cleanup, and shared macro improvements, making analytical data products easier to maintain and more consistent with each other. Partnered with business analysts to reverse-engineer a third-party vendor's SQL transformations and aggregations, then rebuilt them in-house as a star schema in dbt Cloud.</p>
+            <p class="entry-description">During my internship, I partnered with business analysts to reverse-engineer a third-party vendor's SQL transformations and aggregations, then rebuilt them in-house as a star schema in dbt Cloud. Developed and refined dbt Cloud models and Snowflake transformations powering enterprise marketing analytics across paid search, display, social, and organic channels. Designed reusable models and macros built on incremental processing, deliberate materialization strategies, clustering, unique-key management, and data type standardization. Separated two previously combined data projects into independent flows across development, QA, job scheduling, and production, and completed a data-flow rework that relinked models and retired obsolete validation jobs and audit-helper usage. Fixed a missing-data defect in social media reporting by correcting join-key scoping so business logic applied only to the intended records. Added dbt exposures to the marketing mart models, so the lineage from models to downstream dashboards and secure views is visible before a change ships.</p>
           </div>
           <div class="entry-block">
-            <p class="entry-label">Data Quality</p>
-            <p class="entry-description">Built automated validation, QA checks, anomaly-detection logic, lookback controls, and pipeline health monitoring into the transformation layer, so unexpected changes in results surfaced before they reached business reports.</p>
+            <p class="entry-label">Data Quality &amp; Observability</p>
+            <p class="entry-description">Built automated validation, QA checks, lookback controls, and anomaly detection into the transformation layer, so unexpected changes in results surface before they reach business reports. Helped design a pipeline health aggregate model that tracks data drops across the staging, transformation, dimensional, and mart layers. Delivered anomaly detection for organic search, shared data, and onsite placement workflows, and set up a scheduled job cycle to run it. Independently evaluated a third-party data observability platform as a possible replacement for internal monitoring: rebuilt the existing social media, vendor KPI, and digital analytics anomaly logic inside it, compared the two approaches on detection accuracy, scalability, reporting, maintainability, and operational effort, then demonstrated the results live to technical and business stakeholders with a recommendation on broader adoption.</p>
           </div>
           <div class="entry-block">
-            <p class="entry-label">Platform &amp; Deployment</p>
-            <p class="entry-description">Integrated dbt projects with Terraform-managed environments, GitLab CI/CD workflows, environment-specific configuration, source system wiring, and Control-M batch scheduling. This connected transformation development to the way work is validated, deployed, scheduled, and run in production. Ran targeted Control-M refreshes after logic changes so analysts could validate results within the business day instead of waiting for the next scheduled cycle.</p>
+            <p class="entry-label">Production Delivery</p>
+            <p class="entry-description">Integrated dbt projects with Terraform-managed environments, GitLab CI/CD workflows, environment-specific configuration, source system wiring, and Control-M batch scheduling. Executed 50+ production change requests across 10+ projects, each backed by before-and-after validation evidence and formal QA and production deployment steps. Enabled Terraform rollback for the QA and production data platform environments, and coordinated batch image updates, configuration changes, and job-scheduler wiring across projects. Ran targeted Control-M refreshes after logic changes so analysts could validate results within the business day, and share on-call support for production.</p>
           </div>
           <div class="entry-block">
             <p class="entry-label">Backend &amp; Cloud</p>
-            <p class="entry-description">Modernized a Kafka-connected Spring Boot service by resolving dependency conflicts, remediating 40+ security vulnerabilities, hardening security configuration, adding runtime feature flags, and improving production logging. Remediated 10 security vulnerabilities in AWS Lambda functions by upgrading vulnerable package versions.</p>
+            <p class="entry-description">Led the Spring Boot 4 migration of a Kafka consumer service, resolving dependency conflicts, hardening security configuration, integrating centralized application configuration, and improving application and container logging so file-processing outcomes and warnings are easier to diagnose. Built end-to-end local development support for the service, letting developers run it against test Kafka infrastructure, authenticate through a secrets proxy, and consume audit events, then deployed it to two test environments through CI/CD. Remediated 750+ vulnerabilities across our Kafka Consumer and AWS Lambda projects.</p>
+          </div>
+          <div class="entry-block">
+            <p class="entry-label">Documentation &amp; Leadership</p>
+            <p class="entry-description">Wrote technical documentation for pipeline health, anomaly detection, the data-flow rework, deployment processes, and operational procedures. Presented dbt Catalog as part of a team session on Terraform and dbt Manifest, Catalog, and Fusion. Serve as the team's subject-matter expert on the Kafka consumer service, lead knowledge-transfer sessions on platform architecture, production processes, and job scheduling, and support change reviews, demos, and the change-request process. Currently leading our maintenance team that manages bugs, enhancements, and return-to-service efforts across 15+ projects that have been impacted by recent changes in source systems or internally.</p>
           </div>
           <dl class="entry-facts">
             <div><dt>Role</dt><dd>Data Engineer</dd></div>
@@ -563,6 +567,52 @@
                 <li>a CPU-bound task holding Python's GIL, which made failure rates look better as load went up</li>
               </ul>
               <p class="entry-description">I then changed the test strategy to a longer soak test. It exposed slow API degradation that the short runs had missed, with average response times reaching about 42 seconds.</p>
+            </div>
+            <dl class="entry-facts">
+              <div><dt>Role</dt><dd>Graduate Student</dd></div>
+              <div><dt>Timeline</dt><dd><time datetime="2026">2026</time></dd></div>
+            </dl>
+          </div>
+        </details>
+
+        <details class="entry">
+          <summary class="entry-summary">
+            <svg class="icon icon-folder-closed" aria-hidden="true" focusable="false"><use href="#icon-folder" /></svg>
+            <svg class="icon icon-folder-open" aria-hidden="true" focusable="false"><use href="#icon-folder-open" /></svg>
+            <span class="entry-summary-text">
+              <span class="entry-meta">
+                <span class="entry-category">Grad</span>
+                <time class="entry-year" datetime="2026">2026</time>
+              </span>
+              <h4 class="entry-title">Neural Network for Collision Prediction</h4>
+              <p class="entry-blurb">Training a neural network in PyTorch that predicts whether a simulated robot is about to hit something, then letting it steer the robot toward goals using only the moves it thinks are safe.</p>
+            </span>
+            <svg class="icon icon-chevron" aria-hidden="true" focusable="false"><use href="#icon-chevron-right" /></svg>
+          </summary>
+          <div class="entry-body">
+            <span class="entry-ruler" aria-hidden="true"></span>
+            <svg class="texture-entry" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="url(#texture-grid)" /></svg>
+            <div class="entry-block">
+              <p class="entry-label">Tech Stack</p>
+              <ul class="chip-list">
+                <li>Python</li><li>PyTorch</li><li>scikit-learn</li><li>NumPy</li><li>Matplotlib</li><li>Pymunk</li><li>Pygame</li>
+              </ul>
+            </div>
+            <div class="entry-block">
+              <p class="entry-label">Data Collection</p>
+              <p class="entry-description">I let a robot wander randomly through a 2D physics simulation and recorded one sample per action: its five distance-sensor readings, the steering action it took and whether it collided. If a collision happened right after a new action started, the label went to the previous action, since that was the move that actually caused it. I also patched the simulation to run on a newer version of the Pymunk physics library. The final dataset had 11,000 samples, about 16% of them collisions.</p>
+            </div>
+            <div class="entry-block">
+              <p class="entry-label">Data Pipeline</p>
+              <p class="entry-description">I wrapped the data in a PyTorch Dataset that normalizes every feature with a MinMaxScaler and saves the fitted scaler to disk, so the robot's live sensor readings are scaled the same way at inference time. The data is randomly split 80/20 into training and test DataLoaders.</p>
+            </div>
+            <div class="entry-block">
+              <p class="entry-label">Model &amp; Training</p>
+              <p class="entry-description">I designed a feedforward network that takes the five sensor readings plus a proposed action, passes them through a 32-unit ReLU hidden layer and outputs a collision probability through a sigmoid. I trained it with binary cross-entropy loss and the Adam optimizer for 40 epochs, tracked training and test loss every epoch, plotted both curves to watch for overfitting and saved the model only when test loss improved.</p>
+            </div>
+            <div class="entry-block">
+              <p class="entry-label">Goal Seeking in Simulation</p>
+              <p class="entry-description">To test the model, the robot chased goals around the environment. At every step it scored all 11 possible steering actions with the network, kept those with a predicted collision probability under 25% and chose the safe action closest to the direction of the goal. If no action looked safe, it turned around. The model was graded on missed collisions and false alarms, so it had to be cautious without freezing the robot in place.</p>
             </div>
             <dl class="entry-facts">
               <div><dt>Role</dt><dd>Graduate Student</dd></div>
